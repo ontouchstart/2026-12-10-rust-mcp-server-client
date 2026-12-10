@@ -1,0 +1,13 @@
+[package]
+name = "ridgewood_marketing_api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# For JSON serialization/deserialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Standard async runtime (needed for most web frameworks like Axum or Actix)
+tokio = { version = "1.0", features = ["full"] }
+

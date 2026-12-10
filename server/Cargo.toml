@@ -1,0 +1,17 @@
+[package]
+name = "mcp_server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ridgewood_marketing_api = { path = "./ridgewood_marketing_api" }
+axum = { version = "0.7", features = ["macros"] }
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+futures-util = "0.3"
+tokio-stream = { version = "0.1", features = ["sync"] }
+tower-http = { version = "0.5", features = ["cors"] }
+rmcp = { version = "3.12.1", features = ["server", "transport-streamable-http-server", "schemars"] }
+anyhow = "1.0"
+tokio-util = "0.7"

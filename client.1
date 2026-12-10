@@ -1,0 +1,43 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.13kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 54B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/rust:latest
+#3 DONE 0.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/rust:latest@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2
+#5 resolve docker.io/library/rust:latest@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2 done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:9dc965b56b94b0610d86ae07d8e1a0260e9a728a6647bbd0f5dc7872fe892d9c done
+#6 exporting config sha256:b3d9114d9988a5fe813b15dc8b567fb75c741d9bae047fd3ddf2b2c86a9e037e done
+#6 exporting attestation manifest sha256:fa83011568b5e4823d8f958bf46c937b4b74d285e8720367da709a51aa3907f0 done
+#6 exporting manifest list sha256:cb5128179a9e77f8ea7f4067871d791301449080a6777677c7a7db1ebb0139a8 done
+#6 naming to docker.io/library/2026-12-10-rust-server-client-client:latest done
+#6 unpacking to docker.io/library/2026-12-10-rust-server-client-client:latest done
+#6 DONE 0.0s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+Connecting to MCP Server at: http://server:3000/mcp
+Available Tools: [Tool { name: "get_influencers", title: None, description: Some("Get a list of local influencers for a specific town."), input_schema: {"$schema": String("https://json-schema.org/draft/2020-12/schema"), "properties": Object {"town_name": Object {"type": String("string")}}, "required": Array [String("town_name")], "type": String("object")}, output_schema: None, annotations: None, icons: None, meta: None }, Tool { name: "get_marketing_strategy", title: None, description: Some("Generate a structured marketing blueprint based on local demographics and influencer data."), input_schema: {"$schema": String("https://json-schema.org/draft/2020-12/schema"), "properties": Object {"town_name": Object {"type": String("string")}}, "required": Array [String("town_name")], "type": String("object")}, output_schema: None, annotations: None, icons: None, meta: None }, Tool { name: "get_municipality_info", title: None, description: Some("Get general statistics, coordinates, and chamber of commerce info for a town."), input_schema: {"$schema": String("https://json-schema.org/draft/2020-12/schema"), "properties": Object {"town_name": Object {"type": String("string")}}, "required": Array [String("town_name")], "type": String("object")}, output_schema: None, annotations: None, icons: None, meta: None }]
+Calling 'get_marketing_strategy'...
+Result: {
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"influencer_hook\":\"Partner with Sean McCooe to establish local authority.\",\"key_channels\":[\"Instagram (Influencer-led)\",\"Local Chamber of Commerce Events\",\"Walkable District Signage\"],\"recommended_budget_allocation\":{\"influencer_partnerships\":\"40%\",\"local_events\":\"20%\",\"social_ads\":\"40%\"},\"strategy_name\":\"High-Value Local Engagement\",\"target_audience\":\"High-income homeowners and local professionals (Median Home Value: $1.2M)\",\"unique_selling_point\":\"Leveraging Ridgewood's 'Walkable' and 'Top-Rated Schools' status for premium branding.\"}"
+    }
+  ],
+  "isError": false
+}

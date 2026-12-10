@@ -1,0 +1,12 @@
+services:
+  client: 
+    build: .
+    depends_on:
+      - server
+    command: cargo run
+    environment:
+      - SERVER_URL=http://server:3000
+      - CARGO_TARGET_DIR=/var/tmp/cargo-target
+    volumes:
+      - ./client:/client
+    working_dir: /client

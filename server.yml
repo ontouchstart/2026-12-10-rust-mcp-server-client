@@ -1,0 +1,12 @@
+services:
+ server:
+    build: .
+    ports:
+      - "3000:3000"
+    command: cargo run
+    environment:
+      - CARGO_TARGET_DIR=/var/tmp/cargo-target
+    volumes:
+      - ./server:/server
+    working_dir: /server
+    stop_grace_period: 30s 
